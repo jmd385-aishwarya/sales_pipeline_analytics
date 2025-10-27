@@ -1,0 +1,4 @@
+CREATE USER [rawalsingh@jmangroup.com]
+    WITH SID = 0x687BAEEBC37B7244B3D66B7206D9727B, TYPE = E;
+GO
+

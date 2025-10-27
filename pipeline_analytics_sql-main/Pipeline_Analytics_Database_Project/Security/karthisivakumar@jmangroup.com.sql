@@ -1,0 +1,4 @@
+CREATE USER [karthisivakumar@jmangroup.com]
+    WITH SID = 0xC9156C2C9C14FA4E8CA2E77C52E8096C, TYPE = E;
+GO
+

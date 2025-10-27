@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "restore": {
+    "c:\\Users\\SaiKiranNalluri\\OneDrive - JMAN Group Ltd\\Documents\\pipeline_analytics_sql\\Pipeline_Analytics_Database_Project\\Pipeline_Analytics_Database_Project.sqlproj": {}
+  },
+  "projects": {
+    "c:\\Users\\SaiKiranNalluri\\OneDrive - JMAN Group Ltd\\Documents\\pipeline_analytics_sql\\Pipeline_Analytics_Database_Project\\Pipeline_Analytics_Database_Project.sqlproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "c:\\Users\\SaiKiranNalluri\\OneDrive - JMAN Group Ltd\\Documents\\pipeline_analytics_sql\\Pipeline_Analytics_Database_Project\\Pipeline_Analytics_Database_Project.sqlproj",
+        "projectName": "Pipeline_Analytics_Database_Project",
+        "projectPath": "c:\\Users\\SaiKiranNalluri\\OneDrive - JMAN Group Ltd\\Documents\\pipeline_analytics_sql\\Pipeline_Analytics_Database_Project\\Pipeline_Analytics_Database_Project.sqlproj",
+        "packagesPath": "C:\\Users\\SaiKiranNalluri\\.nuget\\packages\\",
+        "outputPath": "c:\\Users\\SaiKiranNalluri\\OneDrive - JMAN Group Ltd\\Documents\\pipeline_analytics_sql\\Pipeline_Analytics_Database_Project\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "configFilePaths": [
+          "C:\\Users\\SaiKiranNalluri\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net46"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net46": {
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "noWarn": [
+            "NU5128"
+          ]
+        }
+      },
+      "frameworks": {
+        "net46": {
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.0, )"
+            }
+          }
+        }
+      }
+    }
+  }
+}

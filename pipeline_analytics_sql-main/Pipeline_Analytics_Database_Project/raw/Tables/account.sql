@@ -1,0 +1,30 @@
+CREATE TABLE [raw].[account] (
+    [scd_key]                     NVARCHAR (MAX) NOT NULL,
+    [accountid]                   NVARCHAR (MAX) NOT NULL,
+    [address1_composite]          VARCHAR (42)   NULL,
+    [industrycode]                INT            NULL,
+    [name]                        VARCHAR (37)   NULL,
+    [new_accounttype]             NVARCHAR (MAX) NULL,
+    [ownerid]                     NVARCHAR (MAX) NOT NULL,
+    [statecode]                   INT            NULL,
+    [revenue]                     DECIMAL (18)   NULL,
+    [address1_line1]              VARCHAR (38)   NULL,
+    [address1_line2]              VARCHAR (38)   NULL,
+    [address1_line3]              VARCHAR (38)   NULL,
+    [address1_city]               VARCHAR (29)   NULL,
+    [address1_stateorprovince]    VARCHAR (39)   NULL,
+    [address1_postalcode]         VARCHAR (36)   NULL,
+    [address1_country]            VARCHAR (32)   NULL,
+    [accountratingcode]           INT            NULL,
+    [customertypecode]            INT            NULL,
+    [websiteurl]                  VARCHAR (32)   NULL,
+    [parentaccountid]             NVARCHAR (MAX) NULL,
+    [crfe8_companyregistrationno] INT            NULL,
+    [numberofemployees]           INT            NULL,
+    [new_source]                  NVARCHAR (50)  NULL,
+    [modifiedon]                  DATETIME2 (7)  NULL,
+    [loaded_at]                   DATETIME2 (7)  NULL,
+    [rn]                          INT            NULL
+);
+GO
+

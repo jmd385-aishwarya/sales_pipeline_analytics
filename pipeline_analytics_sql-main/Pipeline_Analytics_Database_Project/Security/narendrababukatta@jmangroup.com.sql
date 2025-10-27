@@ -1,0 +1,4 @@
+CREATE USER [narendrababukatta@jmangroup.com]
+    WITH SID = 0x70496425135E7441851E82A5642F3C02, TYPE = E;
+GO
+

@@ -1,0 +1,4 @@
+CREATE USER [SERVICE_LEADLENS_READER]
+    WITH PASSWORD = N'2Mbuk{nFh{?f{i|uKjMt1ktzmsFT7_&#$!~<u|5xvInqptQa';
+GO
+

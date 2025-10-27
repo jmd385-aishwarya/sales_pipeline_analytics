@@ -1,0 +1,4 @@
+CREATE USER [nadiminti@jmangroup.com]
+    WITH SID = 0x544AE57F0F8221478EDFB445F3839D34, TYPE = E;
+GO
+

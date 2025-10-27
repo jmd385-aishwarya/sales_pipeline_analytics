@@ -1,0 +1,4 @@
+CREATE USER [likhithagurram@jmangroup.com]
+    WITH SID = 0xF7F8B0D803E77D4E8EAA89B9CBD4DB9D, TYPE = E;
+GO
+

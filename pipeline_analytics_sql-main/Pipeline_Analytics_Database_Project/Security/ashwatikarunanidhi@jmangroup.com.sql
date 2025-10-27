@@ -1,0 +1,4 @@
+CREATE USER [ashwatikarunanidhi@jmangroup.com]
+    WITH SID = 0x2D95E029D260874488D13BF9301DD3CA, TYPE = E;
+GO
+

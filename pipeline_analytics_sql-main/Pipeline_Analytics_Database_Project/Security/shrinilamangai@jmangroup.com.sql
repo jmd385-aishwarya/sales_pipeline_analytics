@@ -1,0 +1,4 @@
+CREATE USER [shrinilamangai@jmangroup.com]
+    WITH SID = 0x11C640D6FD99464886BF1FB1FAD70259, TYPE = E;
+GO
+

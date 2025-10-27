@@ -1,0 +1,4 @@
+CREATE USER [nivethas@jmangroup.com]
+    WITH SID = 0x16DE70493E11B140A15603708ABA9AD9, TYPE = E;
+GO
+

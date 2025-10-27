@@ -1,0 +1,31 @@
+CREATE TABLE [archive].[raw_contact] (
+    [contact_id]                 NVARCHAR (MAX) NULL,
+    [full_name]                  NVARCHAR (MAX) NULL,
+    [email]                      NVARCHAR (MAX) NULL,
+    [phone_number]               NVARCHAR (MAX) NULL,
+    [mobile_phone_number]        NVARCHAR (MAX) NULL,
+    [linkedin_bio]               NVARCHAR (MAX) NULL,
+    [latest_Job_title]           NVARCHAR (MAX) NULL,
+    [associated_company_id]      NVARCHAR (MAX) NULL,
+    [create_date]                NVARCHAR (MAX) NULL,
+    [last_modified_date]         NVARCHAR (MAX) NULL,
+    [last_contacted]             NVARCHAR (MAX) NULL,
+    [last_activity_date]         NVARCHAR (MAX) NULL,
+    [next_activity_date]         NVARCHAR (MAX) NULL,
+    [number_of_times_contacted]  NVARCHAR (MAX) NULL,
+    [number_of_sales_activities] NVARCHAR (MAX) NULL,
+    [first_deal_created_date]    NVARCHAR (MAX) NULL,
+    [contact_owner]              NVARCHAR (MAX) NULL,
+    [created_by_user_id]         NVARCHAR (MAX) NULL,
+    [owner_assigned_date]        NVARCHAR (MAX) NULL,
+    [business_unit_team]         NVARCHAR (MAX) NULL,
+    [number_of_associated_deals] NVARCHAR (MAX) NULL,
+    [first_conversion_date]      NVARCHAR (MAX) NULL,
+    [hs_email_domain]            NVARCHAR (MAX) NULL,
+    [hs_is_unworked]             NVARCHAR (MAX) NULL,
+    [state]                      NVARCHAR (MAX) NULL,
+    [created_at]                 NVARCHAR (MAX) NULL,
+    [updated_at]                 NVARCHAR (MAX) NULL
+);
+GO
+

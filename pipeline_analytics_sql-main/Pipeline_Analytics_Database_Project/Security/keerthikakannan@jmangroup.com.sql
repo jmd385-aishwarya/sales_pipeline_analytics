@@ -1,0 +1,4 @@
+CREATE USER [keerthikakannan@jmangroup.com]
+    WITH SID = 0x207616607C96C048995205CFCDC247F1, TYPE = E;
+GO
+

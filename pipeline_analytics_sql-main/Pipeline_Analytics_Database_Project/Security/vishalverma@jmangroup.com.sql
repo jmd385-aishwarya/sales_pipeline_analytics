@@ -1,0 +1,4 @@
+CREATE USER [vishalverma@jmangroup.com]
+    WITH SID = 0x7A37765399B7B74C811935BDA62ABAD7, TYPE = E;
+GO
+

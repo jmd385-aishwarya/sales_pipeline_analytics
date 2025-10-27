@@ -1,0 +1,4 @@
+CREATE USER [ruthraraj@jmangroup.com]
+    WITH SID = 0x7BE9E9DDFA177D468E43F24780289CBF, TYPE = E;
+GO
+

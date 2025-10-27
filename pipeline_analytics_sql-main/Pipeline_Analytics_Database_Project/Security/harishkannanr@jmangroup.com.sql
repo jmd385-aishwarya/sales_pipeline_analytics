@@ -1,0 +1,4 @@
+CREATE USER [harishkannanr@jmangroup.com]
+    WITH SID = 0x1BAEB5D2DFB88443A40E8627C48D8CF8, TYPE = E;
+GO
+

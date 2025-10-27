@@ -1,0 +1,4 @@
+CREATE USER [himanshusoni@jmangroup.com]
+    WITH SID = 0x18F54D28DB52AB4AAAAD1EE38A8EA582, TYPE = E;
+GO
+

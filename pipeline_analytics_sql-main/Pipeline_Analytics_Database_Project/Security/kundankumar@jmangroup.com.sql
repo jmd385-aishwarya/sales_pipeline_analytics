@@ -1,0 +1,4 @@
+CREATE USER [kundankumar@jmangroup.com]
+    WITH SID = 0xD7D22E5BF1BC1F44A062E927C75CD6D0, TYPE = E;
+GO
+

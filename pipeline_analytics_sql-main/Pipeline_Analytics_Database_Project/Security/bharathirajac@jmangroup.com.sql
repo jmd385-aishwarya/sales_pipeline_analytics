@@ -1,0 +1,4 @@
+CREATE USER [bharathirajac@jmangroup.com]
+    WITH SID = 0x539711B09EDD2647AD643D67E5DDCA4D, TYPE = E;
+GO
+

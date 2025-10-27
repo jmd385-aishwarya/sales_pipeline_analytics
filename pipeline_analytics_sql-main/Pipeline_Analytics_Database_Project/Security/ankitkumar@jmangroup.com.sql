@@ -1,0 +1,4 @@
+CREATE USER [ankitkumar@jmangroup.com]
+    WITH SID = 0x1C1C39C770FD7A45B562872509465F17, TYPE = E;
+GO
+
